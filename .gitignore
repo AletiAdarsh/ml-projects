@@ -1,0 +1,35 @@
+# Data files (too large for git)
+*.csv
+*.tsv
+*.parquet
+*.h5
+*.hdf5
+data/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.pkl
+*.joblib
+*.onnx
+models/
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Environment
+.env
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
